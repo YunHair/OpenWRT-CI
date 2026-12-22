@@ -3,7 +3,7 @@
 CONFIG_PACKAGE_luci-app-diskman=n                
 CONFIG_PACKAGE_luci-app-mosdns=n                 
 CONFIG_PACKAGE_luci-app-rtp2httpd=n              
-CONFIG_PACKAGE_luci-app-unblockneteasemusic=n    
+CONFIG_PACKAGE_luci-app-unblockneteasemusic=y    
 CONFIG_PACKAGE_luci-app-oaf=y
 CONFIG_PACKAGE_luci-app-lucky=y
 CONFIG_PACKAGE_luci-app-advancedplus=y
